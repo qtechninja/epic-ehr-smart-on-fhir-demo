@@ -1,0 +1,19 @@
+{
+  "name": "Epic EHR SMART on FHIR Demo",
+  "slug": "epic-ehr-smart-on-fhir-demo",
+  "created_at": "2026-05-07T09:24:58.579Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://epic-ehr-smart-on-fhir-demo-web.onrender.com",
+    "backend_prod": "https://epic-ehr-smart-on-fhir-demo-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
